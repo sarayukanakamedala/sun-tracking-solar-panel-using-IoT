@@ -1,20 +1,14 @@
-# ☀️ Sun Tracking Solar Panel System
+☀️ Sun Tracking Solar Panel System
 
 > Arduino Uno based automatic sun tracking solar panel using LDR sensors and a servo motor.
 
-**Andhra Loyola Institute of Engineering & Technology**
-Team: 23HP1A0505 · 23HP1A0510 · 23HP1A0515 · 23HP1A0520 · 23HP1A0525
-Guide: K. Satish Sir
-
----
-
-## 📌 About
+📌 About
 
 Fixed solar panels lose efficiency because they can't follow the sun's movement across the sky. This project solves that with a **low-cost automatic sun tracking system** — two LDR sensors continuously detect which side has more sunlight, and the Arduino adjusts a servo motor to tilt the solar panel toward it.
 
 ---
 
-## 🔧 Components
+🔧 Components
 
 | Component | Quantity | Purpose |
 |-----------|----------|---------|
@@ -28,7 +22,7 @@ Fixed solar panels lose efficiency because they can't follow the sun's movement 
 
 ---
 
-## 🔌 Wiring Diagram
+🔌 Wiring Diagram
 
 ```
 LEFT LDR:
@@ -49,7 +43,7 @@ SERVO MOTOR:
 
 ---
 
-## ⚙️ Working Principle
+⚙️ Working Principle
 
 1. Two LDRs are placed on the left and right edges of the solar panel
 2. Arduino reads analog values from both LDRs (0 = dark, 1023 = bright)
@@ -60,7 +54,7 @@ SERVO MOTOR:
 
 ---
 
-## 🚀 How to Upload Code
+🚀 How to Upload Code
 
 1. Install [Arduino IDE](https://www.arduino.cc/en/software)
 2. Open `sun_tracking_solar_panel.ino`
@@ -71,7 +65,7 @@ SERVO MOTOR:
 
 ---
 
-## 📊 Results
+📊 Results
 
 - Panel continuously orients toward maximum sunlight
 - Higher energy output compared to fixed solar panels
@@ -80,7 +74,7 @@ SERVO MOTOR:
 
 ---
 
-## 🌍 Applications
+🌍 Applications
 
 - Home & office solar power systems
 - Solar street lighting
@@ -89,7 +83,7 @@ SERVO MOTOR:
 
 ---
 
-## 🛠️ Adjusting Sensitivity
+🛠️ Adjusting Sensitivity
 
 In the code, change the `TOLERANCE` value:
 ```cpp
@@ -100,15 +94,10 @@ If tracking feels **too slow** → decrease TOLERANCE to 10–15.
 
 ---
 
-## 📁 File Structure
+📁 File Structure
 
 ```
 sun-tracking-solar-panel/
 ├── sun_tracking_solar_panel.ino   ← Main Arduino code
 └── README.md                      ← This file
 ```
-
----
-
-## 📜 License
-Open source for educational use.
